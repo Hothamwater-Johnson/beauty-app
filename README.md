@@ -4,7 +4,7 @@ Beauty Match is a questionnaire-driven makeup recommendation app. It will combin
 
 ## Project status
 
-Phase 0 product and architecture decisions are complete. Phase 1 establishes the React, TypeScript, and Vite application shell, domain contracts, validation boundary, and quality checks.
+Phases 0 and 1 are complete. Phase 2 has a schema-valid 120-product draft catalog and automated coverage checks. Full shade transcription and manual evidence review remain before the Phase 2 gate can close.
 
 ## Development
 
@@ -15,7 +15,7 @@ npm install
 npm run dev
 ```
 
-Run `npm run format:check`, `npm run lint`, `npm run typecheck`, `npm run test:run`, `npm run validate:catalog`, `npm run test:e2e`, and `npm run build` for the complete Phase 1 verification suite.
+Run `npm run format:check`, `npm run lint`, `npm run typecheck`, `npm run test:run`, `npm run validate:catalog`, `npm run test:e2e`, and `npm run build` for the complete quality suite. `npm run populate:catalog` regenerates the draft catalog from the curated foundation source list and public discovery dataset; it requires network access.
 
 ## Project records
 

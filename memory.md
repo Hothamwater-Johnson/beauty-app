@@ -54,3 +54,17 @@ Use this file to record durable project decisions so future work remains consist
 - **Rationale:** Stable boundaries let later profile, preference, catalog, and recommendation work evolve independently while avoiding server rewrite requirements or premature browser and native behavior.
 - **Impact:** UI code may depend on domain contracts, but domain modules cannot import React, browser APIs, delivery adapters, networking, or Capacitor. Phase 2 populates the catalog; Phases 3 and 4 activate storage; Phase 6 activates merchant navigation.
 - **Status:** Accepted.
+
+### 2026-07-11 — Accessible Phase 2 foundation set
+
+- **Decision:** Retain MAC Studio Fix Fluid, NARS Light Reflecting, L'Oréal True Match, and Maybelline Fit Me Matte + Poreless. Replace the eight automation-blocked core lines with MAC Studio Radiance Serum-Powered, MAC Studio Radiance Face and Body, MAC Studio Fix Powder Plus, NARS Natural Matte Longwear, NARS Natural Radiant Longwear, L'Oréal Infallible Fresh Wear, Maybelline Super Stay Lumi-Matte, and e.l.f. Soft Glam Satin.
+- **Rationale:** These official storefronts provide repeatable, accessible first-party product and shade evidence. Public APIs were either too sparse for shade coverage or materially stale, and inaccessible lines could not be curated without fabricating data.
+- **Impact:** Phase 2 coverage validation and curation target these twelve lines. The replaced lines may be reconsidered after approved merchant feeds provide verifiable records; they are not silently substituted back into v1.
+- **Status:** Accepted.
+
+### 2026-07-11 — Phase 2 draft catalog sourcing
+
+- **Decision:** Populate the first 120-product artifact with twelve first-party foundation records, current first-party supplemental concealers, and public Makeup API records for discovery in the remaining guaranteed categories. Imported claims remain unknown unless explicitly tagged, and regeneration is reproducible through `npm run populate:catalog`.
+- **Rationale:** This produces a schema-valid working catalog while preserving provenance and avoiding invented claims. Public discovery data is weaker and older than first-party evidence, so it does not satisfy the final manual-review gate by itself.
+- **Impact:** Phase 2 remains in progress until every foundation shade is transcribed from its own brand and the required manual evidence sample is reviewed. The 120-product count and automated profile coverage may pass before that human gate is complete.
+- **Status:** Accepted.

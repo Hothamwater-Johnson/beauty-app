@@ -1,6 +1,10 @@
 import type {
   Category,
   ClaimRequirement,
+  ColorIntensity,
+  Coverage,
+  Evidence,
+  Finish,
   Look,
   PriceTier,
   ProductSubtype,
@@ -46,12 +50,17 @@ export interface Shade {
   label: string;
   depth: ShadeDepth;
   undertones: Undertone[];
+  provenance: 'brand-stated' | 'human-verified';
+  confidence: 'medium' | 'high';
+  verifiedAt: string;
+  evidence: Evidence;
 }
 
 export interface MerchantOffer {
   merchant: string;
   url: string;
   available: boolean;
+  verifiedAt: string;
 }
 
 export interface Product {
@@ -60,11 +69,18 @@ export interface Product {
   name: string;
   category: Category;
   subtype: ProductSubtype;
+  imageUrl: string;
   priceUsd: number;
   priceTier: PriceTier;
+  priceVerifiedAt: string;
   crueltyFree: TaggedValue<boolean>;
   vegan: TaggedValue<boolean>;
   fragranceFree: TaggedValue<boolean>;
+  finishes: TaggedValue<Finish[]>;
+  coverages: TaggedValue<Coverage[]>;
+  colorIntensities: TaggedValue<ColorIntensity[]>;
+  suitableSkinTypes: TaggedValue<SkinType[]>;
+  longwear: TaggedValue<boolean>;
   offers: MerchantOffer[];
   shades?: Shade[];
 }

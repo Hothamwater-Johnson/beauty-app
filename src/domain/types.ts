@@ -15,6 +15,15 @@ export type ShadeDepth = (typeof shadeDepths)[number];
 export const skinTypes = ['dry', 'normal', 'combination', 'oily'] as const;
 export type SkinType = (typeof skinTypes)[number];
 
+export const finishes = ['natural', 'matte', 'radiant'] as const;
+export type Finish = (typeof finishes)[number];
+
+export const coverages = ['light', 'medium', 'full'] as const;
+export type Coverage = (typeof coverages)[number];
+
+export const colorIntensities = ['soft', 'defined', 'bold'] as const;
+export type ColorIntensity = (typeof colorIntensities)[number];
+
 export const categories = [
   'foundation',
   'concealer',
@@ -62,10 +71,15 @@ export type TagConfidence = (typeof tagConfidences)[number];
 
 export type KnownOrUnknown<T> = T | 'unknown';
 
+export interface Evidence {
+  url: string;
+  note: string;
+}
+
 export interface TaggedValue<T> {
   value: KnownOrUnknown<T>;
   provenance: TagProvenance;
   confidence: TagConfidence;
-  verifiedAt?: string;
-  evidence?: string;
+  verifiedAt: string;
+  evidence: Evidence;
 }

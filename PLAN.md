@@ -74,20 +74,20 @@ The initial catalog will curate these 12 currently available lines. Official pro
 
 | Line | Price tier | Selection evidence |
 |---|---|---|
-| [Fenty Beauty Pro Filt'r Soft Matte Longwear Foundation](https://fentybeauty.com/en-mg/products/pro-filtr-soft-matte-longwear-foundation-498) | Mid | 50 listed shades spanning light through deep |
 | [MAC Studio Fix Fluid SPF 15](https://www.maccosmetics.com/product/13847/120613/products/makeup/face/foundation/studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control) | Mid | 67 shades grouped from light through rich |
-| [Estée Lauder Double Wear Stay-in-Place](https://www.esteelauder.com/product/643/22830/product-catalog/makeup/face/foundation/double-wear/stay-in-place-foundation-original-formula) | Prestige | More than 55 shades with cool, neutral, and warm codes through very deep |
 | [NARS Light Reflecting Advanced Skincare Foundation](https://www.narscosmetics.com/USA/light-reflecting%E2%84%A2-advanced-skincare-foundation/999NAC0000141.html) | Prestige | 46 shades with explicit depth and undertone descriptions, including deep olive |
-| [Haus Labs Triclone Skin Tech Foundation](https://www.hauslabs.com/products/triclone-skin-tech-medium-coverage-foundation) | Prestige | 51 shades across six depth/undertone families |
 | [L'Oréal Paris True Match Super-Blendable](https://www.lorealparisusa.com/makeup/face/foundation-makeup/true-match-super-blendable-makeup) | Drugstore | 47 shades with cool, neutral, and warm codes from fair through deep |
 | [Maybelline Fit Me Matte + Poreless](https://www.maybelline.com/face-makeup/foundation-makeup/fit-me-matte-poreless-foundation) | Drugstore | 40 shades from very light through deep with cool, neutral, and warm options |
-| [Lancôme Teint Idole Ultra Wear](https://www.lancome-usa.com/teint-idole-foundation-reno-pos.html) | Prestige | Shade families span fair, light, medium, tan, and deep |
-| [Clinique Even Better Clinical Serum Foundation](https://www.clinique.com/product/1599/80532/makeup/foundations/even-better-clinicaltm-serum-foundation-broad-spectrum-spf-25) | Prestige | Broad coded range from light through deep; fragrance-free documentation supports sensitive filtering |
-| [Rare Beauty Liquid Touch Weightless Foundation](https://www.rarebeauty.com/products/liquid-touch-weightless-foundation-1) | Mid | 48 shades with coded depth and undertone descriptions |
-| [about-face The Performer](https://aboutface.com/collections/shop-all-about-face/products/the-performer) | Mid | 45 shades with explicit depth/undertone naming and dedicated olive shades |
-| [Make Up For Ever HD Skin](https://www.makeupforever.com/us/en/face/foundation/hd-skin-I000075170.html) | Prestige | 40 shades across light, medium, tan, and deep with red, neutral, and yellow undertones |
+| [MAC Studio Radiance Serum-Powered Foundation](https://www.maccosmetics.com/product/13847/119586/products/makeup/face/foundation/studio-radiance-serum-poweredtm-foundation) | Prestige | 56 structured shade variants with official depth and undertone descriptions |
+| [MAC Studio Radiance Face and Body Radiant Sheer Foundation](https://www.maccosmetics.com/product/13847/32554/products/makeup/face/foundation/studio-radiance-face-and-body-radiant-sheer-foundation) | Prestige | First-party structured shade variants and sheer radiant coverage |
+| [MAC Studio Fix Powder Plus Foundation](https://www.maccosmetics.com/product/13849/251/products/makeup/face/foundation/studio-fix-powder-plus-foundation) | Prestige | First-party structured shade variants across the MAC depth system |
+| [NARS Natural Matte Longwear Foundation](https://www.narscosmetics.com/USA/natural-matte-longwear-foundation/999NAC0000285.html) | Prestige | 49 official shades including very-deep and explicit olive descriptions |
+| [NARS Natural Radiant Longwear Foundation](https://www.narscosmetics.com/USA/natural-radiant-longwear-foundation/999NAC0000065.html) | Prestige | 36 official shades with explicit depth and undertone descriptions |
+| [L'Oréal Paris Infallible Fresh Wear Foundation](https://www.lorealparisusa.com/makeup/face/foundation-makeup/infallible-24-hour-fresh-wear-foundation-lightweight) | Drugstore | Accessible first-party product and shade data |
+| [Maybelline Super Stay Lumi-Matte Foundation](https://www.maybelline.com/face-makeup/foundation-makeup/super-stay-lumi-matte-foundation) | Drugstore | Accessible first-party product and shade data |
+| [e.l.f. Soft Glam Satin Foundation](https://www.elfcosmetics.com/soft-glam-satin-foundation/300238.html) | Drugstore | Accessible first-party product and shade data |
 
-Backup lines, used only if a core line is discontinued, poorly available, or cannot be sourced through an approved merchant, are [Kosas Revealer Skin-Improving Foundation](https://kosas.com/collections/face-makeup/products/revealer-skin-improving-foundation-spf-25), [Covergirl TruBlend Matte Made](https://www.covergirl.com/face-makeup/foundation-and-skin-tints/trublend-matte-made-liquid-foundation), and [NYX Can't Stop Won't Stop](https://www.nyxcosmetics.com/cant-stop-wont-stop-full-coverage-foundation/NYX_636.html). NYX must not replace a core line unless current stock is reconfirmed because its official product page currently shows widespread unavailability.
+The original eight inaccessible lines remain future reconsideration candidates after merchant feeds become available. Phase 2 uses sources that permit repeatable first-party verification rather than treating blocked or unverified records as current.
 
 Merchant/feed availability is a Phase 8 gate, not a Phase 0 claim. Phase 2 may use direct brand or retailer URLs for demo-only catalog records; affiliate URLs replace them only after program approval.
 
