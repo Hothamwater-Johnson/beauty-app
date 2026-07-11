@@ -1,0 +1,49 @@
+# Project Memory
+
+Use this file to record durable project decisions so future work remains consistent.
+
+## Entry format
+
+### YYYY-MM-DD — Decision title
+
+- **Decision:** What was decided.
+- **Rationale:** Why this option was chosen.
+- **Impact:** What this decision affects.
+- **Status:** Proposed, accepted, superseded, or reversed.
+
+## Decisions
+
+### 2026-07-11 — Project planning and session records
+
+- **Decision:** `PLAN.md` is the durable source of truth for application planning. Project-specific operating instructions live in `AGENTS.md`. When the user says “close out session,” create a detailed, dated report under `session-reports/` and reconcile the plan, memory, and qualifying error log.
+- **Rationale:** Future sessions need consistent scope, sequencing, decisions, and handoffs without duplicating the full plan across prompts or relying on conversation history.
+- **Impact:** All future planning and implementation work must consult `PLAN.md` and `memory.md`; session reports are created only on explicit closeout.
+- **Status:** Accepted.
+
+### 2026-07-11 — Initial MVP scope
+
+- **Decision:** The first web MVP uses the working name Beauty Match, includes foundation matching, and guarantees foundation, concealer, blush, mascara, and lip recommendations from a manually curated catalog of approximately 100–200 products. It launches with Everyday and Night Out looks. Camera analysis, accounts, backend services, analytics, feed automation, native wrappers, and additional looks are deferred.
+- **Rationale:** A narrow end-to-end experience tests recommendation quality and user trust before automation or distribution work expands cost and complexity.
+- **Impact:** Phase 1 and later work must not introduce excluded features without an explicit scope change. Final naming and domain purchase remain open business tasks, not implementation blockers.
+- **Status:** Accepted.
+
+### 2026-07-11 — Foundation starter set
+
+- **Decision:** The starter catalog targets 12 core lines: Fenty Pro Filt'r Soft Matte, MAC Studio Fix Fluid, Estée Lauder Double Wear, NARS Light Reflecting, Haus Labs Triclone, L'Oréal True Match, Maybelline Fit Me Matte + Poreless, Lancôme Teint Idole Ultra Wear, Clinique Even Better Clinical Serum, Rare Beauty Liquid Touch, about-face The Performer, and Make Up For Ever HD Skin. Kosas Revealer, Covergirl TruBlend Matte Made, and NYX Can't Stop Won't Stop are conditional backups.
+- **Rationale:** The set spans drugstore through prestige pricing and documents broad depth and undertone coverage, including olive and very-deep candidates. Twelve lines keep manual shade curation bounded.
+- **Impact:** Phase 2 manually verifies and enumerates individual shades. Merchant/feed eligibility is not assumed; unavailable or discontinued lines must be replaced from the backup list only after rechecking current availability.
+- **Status:** Accepted.
+
+### 2026-07-11 — Profile and preference rules
+
+- **Decision:** Vein, jewelry, and white/cream undertone answers have weight 2; sun response has weight 1; explicit olive identification overrides voting; a top-score tie returns neutral; and a user override is final. Shade matching requires compatible undertone and depth within one step. Sensitive users and enabled claim filters exclude unknown status. Category-relative price tiers and maximum price are hard filters; preferred merchant is ranking-only.
+- **Rationale:** These deterministic rules favor user control and prevent recommendations from violating safety- or ethics-related preferences.
+- **Impact:** Domain contracts must represent unknown claims and tag provenance. Recommendation tests must cover ties, olive handling, overrides, adjacent depth, and every hard-filter failure mode.
+- **Status:** Accepted.
+
+### 2026-07-11 — Web application stack
+
+- **Decision:** Use React with TypeScript and Vite, npm, Vitest, React Testing Library, Playwright, Zod, and CSS custom properties with component-scoped CSS. Capacitor remains the later native wrapper behind platform adapters.
+- **Rationale:** React scored highest in the Phase 0 weighted comparison because testing maturity, accessibility-library support, and ecosystem stability outweigh Preact's runtime-size advantage for this image- and catalog-heavy application.
+- **Impact:** Phase 1 can scaffold without further framework or tool selection. Preact is only reconsidered if a measured production build demonstrates a material framework-size problem.
+- **Status:** Accepted.
