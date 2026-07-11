@@ -47,3 +47,10 @@ Use this file to record durable project decisions so future work remains consist
 - **Rationale:** React scored highest in the Phase 0 weighted comparison because testing maturity, accessibility-library support, and ecosystem stability outweigh Preact's runtime-size advantage for this image- and catalog-heavy application.
 - **Impact:** Phase 1 can scaffold without further framework or tool selection. Preact is only reconsidered if a measured production build demonstrates a material framework-size problem.
 - **Status:** Accepted.
+
+### 2026-07-11 — Phase 1 application boundaries
+
+- **Decision:** Use hash-based React routing for static-host and future Capacitor compatibility. Establish framework-independent domain contracts, a versioned Zod catalog envelope, typed asynchronous storage and outbound-link ports, and web adapter skeletons that remain intentionally inactive until their owning phases.
+- **Rationale:** Stable boundaries let later profile, preference, catalog, and recommendation work evolve independently while avoiding server rewrite requirements or premature browser and native behavior.
+- **Impact:** UI code may depend on domain contracts, but domain modules cannot import React, browser APIs, delivery adapters, networking, or Capacitor. Phase 2 populates the catalog; Phases 3 and 4 activate storage; Phase 6 activates merchant navigation.
+- **Status:** Accepted.

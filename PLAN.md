@@ -158,15 +158,17 @@ Price tiers are catalog metadata and user-selectable hard filters. The separate 
 
 ## Phase 1 — Scaffold the web application
 
+**Status: Complete as of 2026-07-11.** The local quality suite and representative phone and desktop Playwright checks pass; the GitHub Actions workflow is ready to run on push or pull request.
+
 ### Work
 
-- Initialize the approved TypeScript web stack.
-- Add routing and a mobile-first application shell.
-- Configure formatting, linting, type checking, tests, and production builds.
-- Add CI checks for build, tests, types, and catalog validation.
-- Define `Profile`, `Preferences`, `Intent`, `Product`, `Shade`, `TaggedValue`, and `RecommendationResult` contracts.
-- Add storage and outbound-link interfaces.
-- Establish accessible design tokens, typography, spacing, focus styles, and tap targets.
+- [x] Initialize the approved TypeScript web stack.
+- [x] Add routing and a mobile-first application shell.
+- [x] Configure formatting, linting, type checking, tests, and production builds.
+- [x] Add CI checks for build, tests, types, and catalog validation.
+- [x] Define `Profile`, `Preferences`, `Intent`, `Product`, `Shade`, `TaggedValue`, and `RecommendationResult` contracts.
+- [x] Add storage and outbound-link interfaces.
+- [x] Establish accessible design tokens, typography, spacing, focus styles, and tap targets.
 
 ### Gate
 

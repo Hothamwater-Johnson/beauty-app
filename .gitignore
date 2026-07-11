@@ -10,6 +10,8 @@ node_modules/
 dist/
 build/
 coverage/
+playwright-report/
+test-results/
 .next/
 .nuxt/
 .output/
@@ -20,6 +22,7 @@ coverage/
 .turbo/
 .vite/
 *.tsbuildinfo
+node_modules/.tmp/
 
 # Logs
 *.log

@@ -1,0 +1,11 @@
+dist
+coverage
+playwright-report
+test-results
+package-lock.json
+AGENTS.md
+PLAN.md
+errors.md
+memory.md
+preplanning/
+session-reports/
